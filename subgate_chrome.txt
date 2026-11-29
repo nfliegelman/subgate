@@ -1,7 +1,7 @@
 ! Title: subgate (chrome)
 ! Description: Subreddits Reddit itself flags 18+, path blocked. Built by subgate v0.4.0.
 ! Homepage: https://github.com/nfliegelman/subgate
-! Version: 2026-11-29T11:55:32Z
+! Version: 2026-11-29T22:14:21Z
 ! Expires: 1 day
 ! Entry count: 20000
 ||reddit.com/r/gonewild^$all
@@ -1030,7 +1030,6 @@
 ||reddit.com/r/brunette^$all
 ||reddit.com/r/doggystylepov^$all
 ||reddit.com/r/lasirena69^$all
-||reddit.com/r/marriedandflirting^$all
 ||reddit.com/r/moundofvenus^$all
 ||reddit.com/r/feet_queens^$all
 ||reddit.com/r/ebonypussyonly^$all
@@ -5892,7 +5891,6 @@
 ||reddit.com/r/meruccubus^$all
 ||reddit.com/r/cockslap^$all
 ||reddit.com/r/bigassemogirls^$all
-||reddit.com/r/reversecowgirl_nsfw^$all
 ||reddit.com/r/ashlyanderson^$all
 ||reddit.com/r/assjobhentai^$all
 ||reddit.com/r/not_cheating_captions^$all
@@ -12061,7 +12059,6 @@
 ||reddit.com/r/opioid_rcs^$all
 ||reddit.com/r/girlswearinghats^$all
 ||reddit.com/r/raiblue^$all
-||reddit.com/r/thesquirtworld^$all
 ||reddit.com/r/bustyema_^$all
 ||reddit.com/r/amberrayne^$all
 ||reddit.com/r/sizetalk^$all
@@ -20004,6 +20001,9 @@
 ||reddit.com/r/stinkysocks_^$all
 ||reddit.com/r/onlyfans_clips^$all
 ||reddit.com/r/titsoutwithadrink^$all
+||reddit.com/r/karmacurves^$all
+||reddit.com/r/yuzurihahentai^$all
+||reddit.com/r/goddessph^$all
 ! Feed hygiene (hides NSFW teasers in feeds and search):
 reddit.com##shreddit-post[nsfw]
 reddit.com##shreddit-blurred-container
