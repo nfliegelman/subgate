@@ -1,7 +1,7 @@
 ! Title: subgate (chrome)
 ! Description: Subreddits Reddit itself flags 18+, path blocked. Built by subgate v0.4.0.
 ! Homepage: https://github.com/nfliegelman/subgate
-! Version: 2026-12-04T18:00:58Z
+! Version: 2026-12-05T02:58:58Z
 ! Expires: 1 day
 ! Entry count: 20000
 ||reddit.com/r/gooned^$all
