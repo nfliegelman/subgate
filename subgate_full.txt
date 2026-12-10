@@ -1,9 +1,9 @@
 ! Title: subgate (full)
 ! Description: Subreddits Reddit itself flags 18+, path blocked. Built by subgate v0.4.0.
 ! Homepage: https://github.com/nfliegelman/subgate
-! Version: 2026-12-09T16:33:20Z
+! Version: 2026-12-10T09:35:09Z
 ! Expires: 1 day
-! Entry count: 85704
+! Entry count: 85703
 ||reddit.com/r/gooned^$all
 ||reddit.com/r/gonewild^$all
 ||reddit.com/r/cumsluts^$all
@@ -9034,7 +9034,6 @@
 ||reddit.com/r/aznnsfw^$all
 ||reddit.com/r/melbournedogging^$all
 ||reddit.com/r/michigan_bbw^$all
-||reddit.com/r/medical_fetish^$all
 ||reddit.com/r/speedos^$all
 ||reddit.com/r/kirstentoosweetfans^$all
 ||reddit.com/r/mimikeene^$all
