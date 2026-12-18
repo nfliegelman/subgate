@@ -1,7 +1,7 @@
 ! Title: subgate (chrome)
 ! Description: Subreddits Reddit itself flags 18+, path blocked. Built by subgate v0.4.0.
 ! Homepage: https://github.com/nfliegelman/subgate
-! Version: 2026-12-18T09:33:24Z
+! Version: 2026-12-18T19:49:23Z
 ! Expires: 1 day
 ! Entry count: 20000
 ||reddit.com/r/gooned^$all
@@ -9311,7 +9311,6 @@
 ||reddit.com/r/nzmeetups^$all
 ||reddit.com/r/nudephotographs^$all
 ||reddit.com/r/incest_adultblogs^$all
-||reddit.com/r/ridingcreampies^$all
 ||reddit.com/r/bibijones^$all
 ||reddit.com/r/celebphotoshoots^$all
 ||reddit.com/r/bunny_colby^$all
@@ -9505,7 +9504,6 @@
 ||reddit.com/r/outiesgw^$all
 ||reddit.com/r/backyardpoolnsfw^$all
 ||reddit.com/r/sommerraygw^$all
-||reddit.com/r/veinytitties^$all
 ||reddit.com/r/thaigw^$all
 ||reddit.com/r/asstrove^$all
 ||reddit.com/r/breedmygirl^$all
@@ -16417,7 +16415,6 @@
 ||reddit.com/r/joannajedrzejczyk^$all
 ||reddit.com/r/facejobz^$all
 ||reddit.com/r/facepussybutthole^$all
-||reddit.com/r/girlsofhorror^$all
 ||reddit.com/r/censored_creators^$all
 ||reddit.com/r/ankitajima^$all
 ||reddit.com/r/michaelaisizzu^$all
@@ -20004,6 +20001,9 @@
 ||reddit.com/r/feetcapital^$all
 ||reddit.com/r/jenniferfairgate^$all
 ||reddit.com/r/imaginarysploosh^$all
+||reddit.com/r/onlyfanspantyhose^$all
+||reddit.com/r/iwant2behim^$all
+||reddit.com/r/syracusecannabis^$all
 ! Feed hygiene (hides NSFW teasers in feeds and search):
 reddit.com##shreddit-post[nsfw]
 reddit.com##shreddit-blurred-container
