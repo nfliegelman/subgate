@@ -1,7 +1,7 @@
 ! Title: subgate (full)
 ! Description: Subreddits Reddit itself flags 18+, path blocked. Built by subgate v0.4.0.
 ! Homepage: https://github.com/nfliegelman/subgate
-! Version: 2026-12-18T00:34:28Z
+! Version: 2026-12-18T09:33:24Z
 ! Expires: 1 day
 ! Entry count: 85718
 ||reddit.com/r/gooned^$all
