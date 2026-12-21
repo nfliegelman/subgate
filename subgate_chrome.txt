@@ -1,7 +1,7 @@
 ! Title: subgate (chrome)
 ! Description: Subreddits Reddit itself flags 18+, path blocked. Built by subgate v0.4.0.
 ! Homepage: https://github.com/nfliegelman/subgate
-! Version: 2026-12-20T19:22:52Z
+! Version: 2026-12-21T00:28:30Z
 ! Expires: 1 day
 ! Entry count: 20000
 ||reddit.com/r/gooned^$all
@@ -7001,7 +7001,6 @@
 ||reddit.com/r/smokingfetishgirls^$all
 ||reddit.com/r/whoresslutsnslaves^$all
 ||reddit.com/r/nudesinreddit^$all
-||reddit.com/r/redheadlovers^$all
 ||reddit.com/r/blackchicksporn^$all
 ||reddit.com/r/girlsloveprecum^$all
 ||reddit.com/r/swimsuitbooty^$all
@@ -20004,6 +20003,7 @@
 ||reddit.com/r/cbeebabes^$all
 ||reddit.com/r/lingeriecommunity^$all
 ||reddit.com/r/cheating_vacation^$all
+||reddit.com/r/strappyheels^$all
 ! Feed hygiene (hides NSFW teasers in feeds and search):
 reddit.com##shreddit-post[nsfw]
 reddit.com##shreddit-blurred-container
