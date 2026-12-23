@@ -1,7 +1,7 @@
 ! Title: subgate (chrome)
 ! Description: Subreddits Reddit itself flags 18+, path blocked. Built by subgate v0.4.0.
 ! Homepage: https://github.com/nfliegelman/subgate
-! Version: 2026-12-23T01:23:26Z
+! Version: 2026-12-23T09:56:57Z
 ! Expires: 1 day
 ! Entry count: 20000
 ||reddit.com/r/gooned^$all
@@ -1785,7 +1785,6 @@
 ||reddit.com/r/indian_exhibitionism^$all
 ||reddit.com/r/skinnyfaketits^$all
 ||reddit.com/r/pissingpeeingporn^$all
-||reddit.com/r/blacked_gw^$all
 ||reddit.com/r/bbwbutthole^$all
 ||reddit.com/r/onlyfans101brandnew^$all
 ||reddit.com/r/hotwifelifestyle^$all
@@ -4562,7 +4561,6 @@
 ||reddit.com/r/blackgaybooty^$all
 ||reddit.com/r/jord627_^$all
 ||reddit.com/r/mdmamollygonewild^$all
-||reddit.com/r/encouraged_bi^$all
 ||reddit.com/r/asstomouth4^$all
 ||reddit.com/r/honeygold^$all
 ||reddit.com/r/oliviadunne^$all
@@ -10853,7 +10851,6 @@
 ||reddit.com/r/pregnantinpublic^$all
 ||reddit.com/r/kenzieannebbc^$all
 ||reddit.com/r/delhi_exhibitionists^$all
-||reddit.com/r/allnaturaltitties^$all
 ||reddit.com/r/prettyfeet^$all
 ||reddit.com/r/nursenoface^$all
 ||reddit.com/r/legs_nsfw^$all
@@ -20004,6 +20001,9 @@
 ||reddit.com/r/freckledbuttholes^$all
 ||reddit.com/r/se_georgia_nudists^$all
 ||reddit.com/r/bathroomgw^$all
+||reddit.com/r/adultindiancreators^$all
+||reddit.com/r/crucesswings^$all
+||reddit.com/r/gonewild20s^$all
 ! Feed hygiene (hides NSFW teasers in feeds and search):
 reddit.com##shreddit-post[nsfw]
 reddit.com##shreddit-blurred-container
