@@ -1,7 +1,7 @@
 ! Title: subgate (chrome)
 ! Description: Subreddits Reddit itself flags 18+, path blocked. Built by subgate v0.4.0.
 ! Homepage: https://github.com/nfliegelman/subgate
-! Version: 2026-12-30T10:42:52Z
+! Version: 2026-12-30T21:22:43Z
 ! Expires: 1 day
 ! Entry count: 20000
 ||reddit.com/r/gooned^$all
@@ -12158,7 +12158,6 @@
 ||reddit.com/r/jizzmask^$all
 ||reddit.com/r/pussy_is_food^$all
 ||reddit.com/r/johannesburgdating^$all
-||reddit.com/r/sluttyblondeteens^$all
 ||reddit.com/r/dirtybutlegal^$all
 ||reddit.com/r/newyorkhookupsites^$all
 ||reddit.com/r/fourchette^$all
@@ -19751,7 +19750,6 @@
 ||reddit.com/r/brazoriacountyswinger^$all
 ||reddit.com/r/432hotwives^$all
 ||reddit.com/r/hairyfansly^$all
-||reddit.com/r/teasingyou^$all
 ||reddit.com/r/selfspank^$all
 ||reddit.com/r/candicensfw^$all
 ||reddit.com/r/barefootbondage^$all
@@ -20004,6 +20002,8 @@
 ||reddit.com/r/pornillustrated^$all
 ||reddit.com/r/shehandsy^$all
 ||reddit.com/r/tristanansfw^$all
+||reddit.com/r/frenchchastityclub^$all
+||reddit.com/r/nonuthuntersgame^$all
 ! Feed hygiene (hides NSFW teasers in feeds and search):
 reddit.com##shreddit-post[nsfw]
 reddit.com##shreddit-blurred-container
